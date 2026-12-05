@@ -1,0 +1,71 @@
+{
+  "ticker": "MSFT",
+  "price": 450.0,
+  "currency": "USD",
+  "timestamp": 1796418001,
+  "timestamp_utc": "2026-12-04T21:00:01+00:00",
+  "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/MSFT?interval=1d&range=5d",
+  "source": "Yahoo Finance chart market data (secondary vendor)",
+  "raw_meta": {
+    "currency": "USD",
+    "symbol": "MSFT",
+    "exchangeName": "NMS",
+    "fullExchangeName": "NasdaqGS",
+    "instrumentType": "EQUITY",
+    "firstTradeDate": 511108200,
+    "regularMarketTime": 1796418001,
+    "hasPrePostMarketData": true,
+    "gmtoffset": -18000,
+    "timezone": "EST",
+    "exchangeTimezoneName": "America/New_York",
+    "regularMarketPrice": 450.0,
+    "regularMarketChangePercent": -3.663,
+    "fulldayPrice": 450.0,
+    "fulldayChange": -20.616,
+    "fulldayChangePercent": -4.414,
+    "fiftyTwoWeekHigh": 559.15,
+    "fiftyTwoWeekLow": 349.2,
+    "regularMarketDayHigh": 459.16,
+    "regularMarketDayLow": 446.2,
+    "regularMarketVolume": 27915997,
+    "longName": "Microsoft Corporation",
+    "shortName": "Microsoft Corporation",
+    "chartPreviousClose": 492.85,
+    "priceHint": 2,
+    "currentTradingPeriod": {
+      "pre": {
+        "timezone": "EST",
+        "start": 1796374800,
+        "end": 1796394600,
+        "gmtoffset": -18000
+      },
+      "regular": {
+        "timezone": "EST",
+        "start": 1796394600,
+        "end": 1796418000,
+        "gmtoffset": -18000
+      },
+      "post": {
+        "timezone": "EST",
+        "start": 1796418000,
+        "end": 1796432400,
+        "gmtoffset": -18000
+      }
+    },
+    "dataGranularity": "1d",
+    "range": "5d",
+    "validRanges": [
+      "1d",
+      "5d",
+      "1mo",
+      "3mo",
+      "6mo",
+      "1y",
+      "2y",
+      "5y",
+      "10y",
+      "ytd",
+      "max"
+    ]
+  }
+}

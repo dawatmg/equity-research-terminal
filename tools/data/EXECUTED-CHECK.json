@@ -1,0 +1,16 @@
+{
+  "mode": "offline regeneration from locally downloaded SEC source files",
+  "checks": {
+    "strict_inputs_passed": 63,
+    "strict_inputs_failed": 0,
+    "direct_filing_passed": 121,
+    "direct_filing_failed": 0
+  },
+  "companies": [
+    "MSFT",
+    "WMT",
+    "KO"
+  ],
+  "scope": "Delivered refresh scripts execute normalization, dimensional supplements, absence classifications, asset refinements and direct filing reconciliation. Financial model forecasts, valuations and exports are outside this data-tool check.",
+  "ko_debt_source_check": "Last three periods select capital-lease-inclusive debt tags; separate adjustment classification included_in_reported_debt."
+}

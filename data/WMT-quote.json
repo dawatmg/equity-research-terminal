@@ -1,0 +1,71 @@
+{
+  "ticker": "WMT",
+  "price": 126.76,
+  "currency": "USD",
+  "timestamp": 1796418001,
+  "timestamp_utc": "2026-12-04T21:00:01+00:00",
+  "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/WMT?interval=1d&range=5d",
+  "source": "Yahoo Finance chart market data (secondary vendor)",
+  "raw_meta": {
+    "currency": "USD",
+    "symbol": "WMT",
+    "exchangeName": "NMS",
+    "fullExchangeName": "NasdaqGS",
+    "instrumentType": "EQUITY",
+    "firstTradeDate": 83597400,
+    "regularMarketTime": 1796418001,
+    "hasPrePostMarketData": true,
+    "gmtoffset": -18000,
+    "timezone": "EST",
+    "exchangeTimezoneName": "America/New_York",
+    "regularMarketPrice": 126.76,
+    "regularMarketChangePercent": 0.571,
+    "fulldayPrice": 126.76,
+    "fulldayChange": 0.86,
+    "fulldayChangePercent": 0.682,
+    "fiftyTwoWeekHigh": 135.16,
+    "fiftyTwoWeekLow": 102.15,
+    "regularMarketDayHigh": 128.64,
+    "regularMarketDayLow": 126.448,
+    "regularMarketVolume": 19418879,
+    "longName": "Walmart Inc.",
+    "shortName": "Walmart Inc.",
+    "chartPreviousClose": 133.13,
+    "priceHint": 2,
+    "currentTradingPeriod": {
+      "pre": {
+        "timezone": "EST",
+        "end": 1796394600,
+        "start": 1796374800,
+        "gmtoffset": -18000
+      },
+      "regular": {
+        "timezone": "EST",
+        "end": 1796418000,
+        "start": 1796394600,
+        "gmtoffset": -18000
+      },
+      "post": {
+        "timezone": "EST",
+        "end": 1796432400,
+        "start": 1796418000,
+        "gmtoffset": -18000
+      }
+    },
+    "dataGranularity": "1d",
+    "range": "5d",
+    "validRanges": [
+      "1d",
+      "5d",
+      "1mo",
+      "3mo",
+      "6mo",
+      "1y",
+      "2y",
+      "5y",
+      "10y",
+      "ytd",
+      "max"
+    ]
+  }
+}

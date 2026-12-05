@@ -1,0 +1,41 @@
+{
+  "MSFT": {
+    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+    "filing_date": "2026-07-29",
+    "form": "10-K",
+    "facts": [
+      {"claim": "FY2026 Azure and other cloud-services revenue increased 41%.", "locator": "Item 7, Intelligent Cloud FY2026 discussion"},
+      {"claim": "Microsoft Cloud revenue rose 27% to $214.4 billion and commercial remaining performance obligations rose 84% to $678 billion.", "locator": "Item 7, FY2026 highlights"},
+      {"claim": "The filing identifies infrastructure investment before fully developed revenue streams and uncertain customer demand as risks.", "locator": "Item 1A, cloud and AI infrastructure investment risks"}
+    ],
+    "analytical_question": "Can cloud monetization and utilization justify the cash and lease-funded infrastructure expansion?",
+    "bear_test": "Higher depreciation and infrastructure commitments could absorb incremental cloud gross profit; revenue growth alone does not establish adequate returns.",
+    "label": "Facts above are sourced; investment question and bear test are analytical inferences, not management guidance."
+  },
+  "WMT": {
+    "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/wmt-20260131.htm",
+    "filing_date": "2026-03-13",
+    "form": "10-K",
+    "facts": [
+      {"claim": "FY2026 total revenue was $713.163 billion, including $6.750 billion membership and other income.", "locator": "Consolidated Statements of Income, p52"},
+      {"claim": "The filing describes expansion of membership, advertising, marketplace and fulfillment services within its omnichannel business.", "locator": "Item 1, business strategy"},
+      {"claim": "The filing warns that greater online grocery concentration may reduce store traffic and cross-store selling; ecommerce investment costs can pressure performance.", "locator": "Item 1A, ecommerce risk"}
+    ],
+    "analytical_question": "Can the mix shift toward membership and complementary services offset fulfillment costs and sustain operating margin?",
+    "bear_test": "A premium valuation can disappoint even with sales growth if delivery costs, trade friction or mix prevent incremental margin expansion.",
+    "label": "Facts above are sourced; investment question and bear test are analytical inferences, not management guidance."
+  },
+  "KO": {
+    "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/ko-20251231.htm",
+    "filing_date": "2026-02-20",
+    "form": "10-K",
+    "facts": [
+      {"claim": "FY2025 revenue growth bridge attributes 1% to volume and 4% to price/mix, offset by 2% currency and 1% acquisition/divestiture effects; total growth was 2% after rounding.", "locator": "Item 7, net operating revenue growth bridge"},
+      {"claim": "The company paid a $6.0 billion IRS tax litigation deposit in September 2024; the filing describes possible additional liabilities for later years if its position fails.", "locator": "Item 3 and Note 15, US federal income tax dispute"},
+      {"claim": "FY2025 operating cash flow was $7.408 billion versus $13.137 billion consolidated net income.", "locator": "Consolidated Statements of Cash Flows, p64"}
+    ],
+    "analytical_question": "Does pricing power support the implied growth expectations after currency, tax-dispute cash needs and reinvestment?",
+    "bear_test": "Price/mix gains may not replace volume growth indefinitely, and cash-flow timing plus unresolved tax exposure can weaken equity cash conversion.",
+    "label": "Facts above are sourced; investment question and bear test are analytical inferences, not management guidance."
+  }
+}
