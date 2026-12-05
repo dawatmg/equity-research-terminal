@@ -1,0 +1,398 @@
+{
+  "cik": 1234567,
+  "entityName": "Fixture Co",
+  "facts": {
+    "us-gaap": {
+      "RevenueFromContractWithCustomerExcludingAssessedTax": {
+        "units": {
+          "USD": [
+            {
+              "start": "2022-10-01",
+              "end": "2023-09-30",
+              "val": 1000,
+              "accn": "0000-FY23-orig",
+              "fy": 2023,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2023-11-01"
+            },
+            {
+              "start": "2022-10-01",
+              "end": "2023-09-30",
+              "val": 1010,
+              "accn": "0000-FY24-restate",
+              "fy": 2024,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2024-11-01"
+            },
+            {
+              "start": "2023-10-01",
+              "end": "2024-03-30",
+              "val": 560,
+              "accn": "0000-Q2-24",
+              "fy": 2024,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2024-05-01"
+            },
+            {
+              "start": "2022-10-01",
+              "end": "2023-04-01",
+              "val": 520,
+              "accn": "0000-Q2-23",
+              "fy": 2023,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2023-05-01"
+            },
+            {
+              "start": "2022-10-01",
+              "end": "2023-04-01",
+              "val": 520,
+              "accn": "0000-Q2-24-comp",
+              "fy": 2024,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2024-05-01"
+            }
+          ]
+        }
+      },
+      "Revenues": {
+        "units": {
+          "USD": [
+            {
+              "start": "2022-10-01",
+              "end": "2023-09-30",
+              "val": 9999,
+              "accn": "0000-FY23-orig",
+              "fy": 2023,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2023-11-01"
+            }
+          ]
+        }
+      },
+      "CostOfRevenue": {
+        "units": {
+          "USD": [
+            {
+              "start": "2022-10-01",
+              "end": "2023-09-30",
+              "val": 600,
+              "accn": "0000-FY23-orig",
+              "fy": 2023,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2023-11-01"
+            },
+            {
+              "start": "2023-10-01",
+              "end": "2024-03-30",
+              "val": 340,
+              "accn": "0000-Q2-24",
+              "fy": 2024,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2024-05-01"
+            },
+            {
+              "start": "2022-10-01",
+              "end": "2023-04-01",
+              "val": 320,
+              "accn": "0000-Q2-23",
+              "fy": 2023,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2023-05-01"
+            }
+          ]
+        }
+      },
+      "OperatingIncomeLoss": {
+        "units": {
+          "USD": [
+            {
+              "start": "2022-10-01",
+              "end": "2023-09-30",
+              "val": 250,
+              "accn": "0000-FY23-orig",
+              "fy": 2023,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2023-11-01"
+            },
+            {
+              "start": "2023-10-01",
+              "end": "2024-03-30",
+              "val": 130,
+              "accn": "0000-Q2-24",
+              "fy": 2024,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2024-05-01"
+            },
+            {
+              "start": "2022-10-01",
+              "end": "2023-04-01",
+              "val": 120,
+              "accn": "0000-Q2-23",
+              "fy": 2023,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2023-05-01"
+            }
+          ]
+        }
+      },
+      "DepreciationDepletionAndAmortization": {
+        "units": {
+          "USD": [
+            {
+              "start": "2022-10-01",
+              "end": "2023-09-30",
+              "val": 80,
+              "accn": "0000-FY23-orig",
+              "fy": 2023,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2023-11-01"
+            },
+            {
+              "start": "2023-10-01",
+              "end": "2024-03-30",
+              "val": 45,
+              "accn": "0000-Q2-24",
+              "fy": 2024,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2024-05-01"
+            },
+            {
+              "start": "2022-10-01",
+              "end": "2023-04-01",
+              "val": 40,
+              "accn": "0000-Q2-23",
+              "fy": 2023,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2023-05-01"
+            }
+          ]
+        }
+      },
+      "NetIncomeLoss": {
+        "units": {
+          "USD": [
+            {
+              "start": "2022-10-01",
+              "end": "2023-09-30",
+              "val": 180,
+              "accn": "0000-FY23-orig",
+              "fy": 2023,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2023-11-01"
+            },
+            {
+              "start": "2023-10-01",
+              "end": "2024-03-30",
+              "val": 90,
+              "accn": "0000-Q2-24",
+              "fy": 2024,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2024-05-01"
+            },
+            {
+              "start": "2022-10-01",
+              "end": "2023-04-01",
+              "val": 85,
+              "accn": "0000-Q2-23",
+              "fy": 2023,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2023-05-01"
+            }
+          ]
+        }
+      },
+      "PaymentsToAcquirePropertyPlantAndEquipment": {
+        "units": {
+          "USD": [
+            {
+              "start": "2022-10-01",
+              "end": "2023-09-30",
+              "val": 100,
+              "accn": "0000-FY23-orig",
+              "fy": 2023,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2023-11-01"
+            },
+            {
+              "start": "2023-10-01",
+              "end": "2023-12-31",
+              "val": 30,
+              "accn": "0000-Q1-24",
+              "fy": 2024,
+              "fp": "Q1",
+              "form": "10-Q",
+              "filed": "2024-02-01"
+            },
+            {
+              "start": "2024-01-01",
+              "end": "2024-03-30",
+              "val": 35,
+              "accn": "0000-Q2-24",
+              "fy": 2024,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2024-05-01"
+            },
+            {
+              "start": "2022-10-01",
+              "end": "2022-12-31",
+              "val": 25,
+              "accn": "0000-Q1-23",
+              "fy": 2023,
+              "fp": "Q1",
+              "form": "10-Q",
+              "filed": "2023-02-01"
+            },
+            {
+              "start": "2023-01-01",
+              "end": "2023-03-30",
+              "val": 25,
+              "accn": "0000-Q2-23",
+              "fy": 2023,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2023-05-01"
+            }
+          ]
+        }
+      },
+      "InterestExpenseNonoperating": {
+        "units": {
+          "USD": [
+            {
+              "start": "2022-10-01",
+              "end": "2023-09-30",
+              "val": 20,
+              "accn": "0000-FY23-orig",
+              "fy": 2023,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2023-11-01"
+            }
+          ]
+        }
+      },
+      "WeightedAverageNumberOfDilutedSharesOutstanding": {
+        "units": {
+          "shares": [
+            {
+              "start": "2022-10-01",
+              "end": "2023-09-30",
+              "val": 100,
+              "accn": "0000-FY23-orig",
+              "fy": 2023,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2023-11-01"
+            }
+          ]
+        }
+      },
+      "CashAndCashEquivalentsAtCarryingValue": {
+        "units": {
+          "USD": [
+            {
+              "end": "2023-09-30",
+              "val": 300,
+              "accn": "0000-FY23-orig",
+              "fy": 2023,
+              "fp": "FY",
+              "form": "10-K",
+              "filed": "2023-11-01"
+            },
+            {
+              "end": "2024-03-30",
+              "val": 350,
+              "accn": "0000-Q2-24",
+              "fy": 2024,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2024-05-01"
+            }
+          ]
+        }
+      },
+      "ShortTermInvestments": {
+        "units": {
+          "USD": [
+            {
+              "end": "2024-03-30",
+              "val": 150,
+              "accn": "0000-Q2-24",
+              "fy": 2024,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2024-05-01"
+            }
+          ]
+        }
+      },
+      "LongTermDebtNoncurrent": {
+        "units": {
+          "USD": [
+            {
+              "end": "2024-03-30",
+              "val": 500,
+              "accn": "0000-Q2-24",
+              "fy": 2024,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2024-05-01"
+            }
+          ]
+        }
+      },
+      "LongTermDebtCurrent": {
+        "units": {
+          "USD": [
+            {
+              "end": "2024-03-30",
+              "val": 100,
+              "accn": "0000-Q2-24",
+              "fy": 2024,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2024-05-01"
+            }
+          ]
+        }
+      }
+    },
+    "dei": {
+      "EntityCommonStockSharesOutstanding": {
+        "units": {
+          "shares": [
+            {
+              "end": "2024-04-15",
+              "val": 102,
+              "accn": "0000-Q2-24",
+              "fy": 2024,
+              "fp": "Q2",
+              "form": "10-Q",
+              "filed": "2024-05-01"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

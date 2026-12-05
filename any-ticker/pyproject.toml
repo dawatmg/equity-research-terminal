@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edgarval"
+version = "0.1.0"
+description = "Pull XBRL financials from SEC EDGAR and generate a live-formula Excel comps + DCF model."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Varun Balaji" }]
+keywords = ["sec", "edgar", "xbrl", "valuation", "dcf", "comps", "finance", "excel"]
+dependencies = ["requests>=2.28", "pandas>=1.5", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=7.0"]
+
+[project.scripts]
+edgarval = "edgarval.__main__:main"
+
+[tool.setuptools]
+packages = ["edgarval"]

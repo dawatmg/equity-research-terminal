@@ -1,0 +1,2 @@
+[console_scripts]
+edgarval = edgarval.__main__:main

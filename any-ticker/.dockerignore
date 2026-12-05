@@ -1,0 +1,10 @@
+.venv
+__pycache__
+*.pyc
+runs
+web_workbooks
+.edgar_cache
+edgarval.config.json
+test_adapter.py
+test_server.py
+tests
